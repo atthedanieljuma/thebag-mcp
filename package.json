@@ -1,0 +1,36 @@
+{
+  "name": "thebag-ke-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for The Bag Kenya — browse and shop limited-edition fashion via AI assistants",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "thebag-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ecommerce",
+    "fashion",
+    "kenya",
+    "shopping",
+    "ai",
+    "claude"
+  ],
+  "author": "The Bag Kenya",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@supabase/supabase-js": "^2.39.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.10.0"
+  }
+}
